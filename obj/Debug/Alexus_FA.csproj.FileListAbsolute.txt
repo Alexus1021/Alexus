@@ -1,0 +1,8 @@
+D:\Universidad(Visual Studio)\Alexus_FA\bin\Debug\Alexus_FA.exe.config
+D:\Universidad(Visual Studio)\Alexus_FA\bin\Debug\Alexus_FA.exe
+D:\Universidad(Visual Studio)\Alexus_FA\bin\Debug\Alexus_FA.pdb
+D:\Universidad(Visual Studio)\Alexus_FA\obj\Debug\Alexus_FA.csproj.AssemblyReference.cache
+D:\Universidad(Visual Studio)\Alexus_FA\obj\Debug\Alexus_FA.csproj.CoreCompileInputs.cache
+D:\Universidad(Visual Studio)\Alexus_FA\obj\Debug\Alexus_FA.exe
+D:\Universidad(Visual Studio)\Alexus_FA\obj\Debug\Alexus_FA.pdb
+D:\Universidad(Visual Studio)\Alexus_FA\obj\Debug\Alexus_FA.exe.config
